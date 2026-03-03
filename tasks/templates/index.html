@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo List</title>
+</head>
+<body>
+
+<h1>All Tasks</h1>
+
+{% for task in tasks %}
+    <p>{{ task.title }}</p>
+{% empty %}
+    <p>No tasks yet</p>
+{% endfor %}
+
+</body>
+</html>
